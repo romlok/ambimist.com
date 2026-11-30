@@ -4,7 +4,9 @@
 
 Since the start of September 2026, I've been compiling weekly showcases of native-Linux games that release on Steam, and uploading the videos to my [Game Gubbins PeerTube channel](https://spectra.video/c/game_gubbins/videos).  (Though since their relevance is short-lived, I only keep the most recent few showcases to avoid cluttering up my channel, and to save my PeerTube provider some resources)
 
-Each showcase is a compilation of the first trailer video on each game's Steam page, capped at 1 minute per trailer.  These videos, plus some custom bumper/title cards, are all fed into one enormous ffmpeg command to produce the showcase.  To try and avoid embedding my own genre and stylistic biases, there's no curation beyond the general inclusion criteria.
+Each showcase is a compilation of the first trailer video on each game's Steam page, capped at 1 minute per trailer.  These videos, plus some custom bumper/title cards, are all fed into one enormous ffmpeg command to produce the finished showcase.
+
+To try and avoid embedding my own genre and stylistic biases, there's no explicit curation beyond some general inclusion criteria.
 
 
 ### Inclusion criteria
@@ -29,7 +31,7 @@ Thus I only include games that:
 2. Have zero OS-specific depots - ie. every OS gets all the files.
 
 
-#### Must have a Linux config option
+#### Must have a Linux launch config
 
 Delivering the files is only one of the necessary steps for having a game run from Steam.  You also have to have at least one launch option pointing to the Linux binary.
 
