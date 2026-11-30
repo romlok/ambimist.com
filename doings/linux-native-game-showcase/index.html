@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Linux Native Game Showcase | Move deliberately and fix things</title>
+	<link rel="stylesheet" type="text/css" href="/css/style.css" />
+</head>
+<body>
+	<header>
+		<h1><a href="/">Move deliberately and fix things</a></h1>
+	</header>
+
+	<nav aria-labelledby="primary">
+<a href="/doings">Doings</a>
+<a href="/thoughts">Thoughts</a>
+	</nav>
+
+	<section id="page-history">
+		<a href="history.html">History</a>
+		<span class="item created">
+			<span class="event">Created</span>
+			<time class="time">2026-11-30</time>
+		</span>
+		<span class="item updated">
+			<span class="event">Updated</span>
+			<time class="time">2026-11-30</time>
+		</span>
+	</section>
+
+	<main>
+<h2 id="linux-native-game-showcase">Linux Native Game Showcase</h2>
+<figure>
+<img src="/img/lngs/showcase_thumb.jpeg"
+alt="Video thumbnail for one of the showcases" />
+<figcaption aria-hidden="true">Video thumbnail for one of the
+showcases</figcaption>
+</figure>
+<p>Since the start of September 2026, I've been compiling weekly
+showcases of native-Linux games that release on Steam, and uploading the
+videos to my <a href="https://spectra.video/c/game_gubbins/videos">Game
+Gubbins PeerTube channel</a>. (Though since their relevance is
+short-lived, I only keep the most recent few showcases to avoid
+cluttering up my channel, and to save my PeerTube provider some
+resources)</p>
+<p>Each showcase is a compilation of the first trailer video on each
+game's Steam page, capped at 1 minute per trailer. These videos, plus
+some custom bumper/title cards, are all fed into one enormous ffmpeg
+command to produce the showcase. To try and avoid embedding my own genre
+and stylistic biases, there's no curation beyond the general inclusion
+criteria.</p>
+<h3 id="inclusion-criteria">Inclusion criteria</h3>
+<p>The numbers vary week to week, but even for only games supporting
+Linux natively, there are a <em>lot</em> of new releases every week. So
+I've defined a few criteria to filter out some of the noise:</p>
+<h4 id="must-advertise-linux-support">Must advertise Linux support</h4>
+<p>This should be more or less obvious - the game's store page has to
+have the SteamOS icon indicating Linux is supported natively.</p>
+<h4 id="must-have-a-non-empty-linux-depot">Must have a non-empty Linux
+depot</h4>
+<p>A disappointing number of games which purport to support Linux
+natively don't actually support Linux natively, or are victims of
+Steam's convoluted and confusing system and its admin UI.</p>
+<p>In Steam, a "depot" is a container for some or all of a game's files.
+These can be tagged as specific to one or more operating systems, so
+different OSes can receive different files for the same game.</p>
+<p>Thus I only include games that:</p>
+<ol type="1">
+<li>Have at least one Linux-specific depot <em>which is not empty</em>;
+or</li>
+<li>Have zero OS-specific depots - ie. every OS gets all the files.</li>
+</ol>
+<h4 id="must-have-a-linux-config-option">Must have a Linux config
+option</h4>
+<p>Delivering the files is only one of the necessary steps for having a
+game run from Steam. You also have to have at least one launch option
+pointing to the Linux binary.</p>
+<p>The intended way of doing this in Steam's back-end is to provide a
+launch config for each OS/platform, pointing to a native executable.
+Though I have seen one game which for some reason just gave all the
+launch options to everyone, forcing the end user to pick the right one
+for their platform!</p>
+<p>Some developers also seem to think that pointing Linux users at a
+Windows exe file is all you need to do, so for showcase purposes any
+config pointing to an executable that ends in .exe is considered
+invalid!</p>
+<h4 id="no-ai">No AI</h4>
+<p>No slop. This is an ethical stance.</p>
+<p>Unfortunately, Steam is kinda wishy-washy on their AI disclaimers.
+Not only does Steam not consider vibe coding to warrant a disclaimer,
+but as far as I can tell there's no punishment for lying or "forgetting"
+to mention this information.</p>
+<p>It would be far better if developers were given an option to
+explicitly attest that no GenAI has been used, in a standardised form,
+but I have to do my best with the information Steam provides.</p>
+<h4 id="the-trailer-must-have-audio">The trailer must have audio</h4>
+<p>This is a fairly new addition to the inclusion criteria, but for a
+video showcase, it's an attempt to raise the quality bar a little.</p>
+<h4 id="full-releases-not-early-access">Full releases, not Early
+Access</h4>
+<p>This is a criteria I've wavered back and forth on. As a rule, I don't
+personally purchase Early Access games - I'd rather wait for the
+experience to be complete (or cancelled, or abandoned and just shat out)
+before I judge it - but I don't take a particularly hard stance, and do
+think it can be valuable to give Early Access games exposure.</p>
+<p>But I most recently started excluding Early Access games after a
+couple of weeks of 2+ hour showcases, where I was looking for any lever
+I could find to cut down the runtime!</p>
+<h3 id="why-do-i-do-this">Why do I do this?</h3>
+<p>I'm doing this because I'm a Linux user who likes to play games, and
+who wants to support artists who choose to explicitly support Linux with
+their games.</p>
+<p>I'm also a Fedizen, and want to promote using platforms outside the
+mainstream tech companies' walled gardens, including PeerTube for
+hosting videos.</p>
+<p>And as a consequence of reviewing each showcase before uploading it
+(just in case something untoward gets in!), I find it's become a major
+source for my finding interesting new games!</p>
+<h3 id="interested">Interested?</h3>
+<p>Check out the previous showcases on my <a
+href="https://spectra.video/c/game_gubbins/videos">Game Gubbins PeerTube
+channel</a>, and subscribe with your Fediverse account or plain RSS to
+get updated on new showcases every weekend!</p>
+	</main>
+
+	<footer>
+<a href="https://spectra.video/a/ambimist/">
+	<img alt="Peertube" src="/img/peertube-logo-black.svg" title="Videos on PeerTube" />
+</a>
+<a href="https://uttergubbins.itch.io">
+	<img alt="Itch.io" src="/img/itchio-logo-textless-black.svg" title="Games on Itch.io" />
+</a>
+<a rel="me" href="https://toot.io/@ambimist">
+	<img alt="Mastodon" src="/img/mastodon-black.svg" title="Ramblings on Fedi" />
+</a>
+	</footer>
+</body>
+</html>
